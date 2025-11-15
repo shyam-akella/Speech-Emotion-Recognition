@@ -1,4 +1,4 @@
-#  Speech Emotion Recognition (SER)
+#  Emotion Detection Using Speech Patterns  
 
 This project is a deep-learning-based audio classification system that recognizes human emotions from speech. Built using Python, TensorFlow/Keras, and Librosa, it processes voice recordings, extracts acoustic features, and classifies emotions such as happy, sad, angry, neutral, and more.
 
